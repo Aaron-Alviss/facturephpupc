@@ -1,0 +1,42 @@
+[
+    {
+        "code_barre": "6161116400109",
+        "nom": "Jus blue",
+        "prix_unitaire_ht": 500,
+        "date_expiration": "2029-01-24",
+        "quantite_stock": 70,
+        "date_enregistrement": "2026-04-26"
+    },
+    {
+        "code_barre": "0722777707509",
+        "nom": "eau",
+        "prix_unitaire_ht": 50,
+        "date_expiration": "",
+        "quantite_stock": 80,
+        "date_enregistrement": "2026-04-27"
+    },
+    {
+        "code_barre": "721777701500",
+        "nom": "eau pur",
+        "prix_unitaire_ht": 500,
+        "date_expiration": "",
+        "quantite_stock": 80,
+        "date_enregistrement": "2026-04-27"
+    },
+    {
+        "code_barre": "6009879794687",
+        "nom": "Zest",
+        "prix_unitaire_ht": 1000,
+        "date_expiration": "2027-10-07",
+        "quantite_stock": 34,
+        "date_enregistrement": "2026-04-27"
+    },
+    {
+        "code_barre": "5410832568237",
+        "nom": "mayonaise",
+        "prix_unitaire_ht": 3500,
+        "date_expiration": "2027-06-07",
+        "quantite_stock": 55,
+        "date_enregistrement": "2026-04-28"
+    }
+]

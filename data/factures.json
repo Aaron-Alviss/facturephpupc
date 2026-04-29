@@ -1,0 +1,117 @@
+[
+    {
+        "id_facture": "FAC-20260427-133915",
+        "date": "2026-04-27",
+        "heure": "13:39:15",
+        "caissier": "admin",
+        "articles": [
+            {
+                "code_barre": "6161116400109",
+                "nom": "Jus blue",
+                "prix_unitaire_ht": 500,
+                "quantite": 2,
+                "sous_total_ht": 1000
+            }
+        ],
+        "total_ht": 1000,
+        "tva": 180,
+        "total_ttc": 1180
+    },
+    {
+        "id_facture": "FAC-20260427-135509",
+        "date": "2026-04-27",
+        "heure": "13:55:09",
+        "caissier": "admin",
+        "articles": [
+            {
+                "code_barre": "6161116400109",
+                "nom": "Jus blue",
+                "prix_unitaire_ht": 500,
+                "quantite": 2,
+                "sous_total_ht": 1000
+            }
+        ],
+        "total_ht": 1000,
+        "tva": 180,
+        "total_ttc": 1180
+    },
+    {
+        "id_facture": "FAC-20260427-135948",
+        "date": "2026-04-27",
+        "heure": "13:59:48",
+        "caissier": "admin",
+        "articles": [
+            {
+                "code_barre": "6009879794687",
+                "nom": "Zest",
+                "prix_unitaire_ht": 1000,
+                "quantite": 2,
+                "sous_total_ht": 2000
+            }
+        ],
+        "total_ht": 2000,
+        "tva": 360,
+        "total_ttc": 2360
+    },
+    {
+        "id_facture": "FAC-20260428-203425",
+        "date": "2026-04-28",
+        "heure": "20:34:25",
+        "caissier": "admin",
+        "articles": [
+            {
+                "code_barre": "5410832568237",
+                "nom": "mayonaise",
+                "prix_unitaire_ht": 3500,
+                "quantite": 4,
+                "sous_total_ht": 14000
+            }
+        ],
+        "total_ht": 14000,
+        "tva": 2520,
+        "total_ttc": 16520
+    },
+    {
+        "id_facture": "FAC-20260429-135722",
+        "date": "2026-04-29",
+        "heure": "13:57:22",
+        "caissier": "admin",
+        "articles": [
+            {
+                "code_barre": "5410832568237",
+                "nom": "mayonaise",
+                "prix_unitaire_ht": 3500,
+                "quantite": 4,
+                "sous_total_ht": 14000
+            }
+        ],
+        "total_ht": 14000,
+        "tva": 2520,
+        "total_ttc": 16520
+    },
+    {
+        "id_facture": "FAC-20260429-140513",
+        "date": "2026-04-29",
+        "heure": "14:05:13",
+        "caissier": "admin",
+        "articles": [
+            {
+                "code_barre": "5410832568237",
+                "nom": "mayonaise",
+                "prix_unitaire_ht": 3500,
+                "quantite": 4,
+                "sous_total_ht": 14000
+            },
+            {
+                "code_barre": "5410832568237",
+                "nom": "mayonaise",
+                "prix_unitaire_ht": 3500,
+                "quantite": 1,
+                "sous_total_ht": 3500
+            }
+        ],
+        "total_ht": 17500,
+        "tva": 3150,
+        "total_ttc": 20650
+    }
+]
